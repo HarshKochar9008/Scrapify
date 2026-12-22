@@ -9,6 +9,11 @@ from urllib.parse import urljoin, urlparse
 from datetime import datetime
 import os
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 class AllInOneShopifyScraper:
     def __init__(self, base_url, db_name="shopify_complete.db"):
         self.base_url = base_url.rstrip('/')

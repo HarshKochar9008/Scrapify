@@ -1,2 +1,4 @@
 /shopify_complete.db
 /shopify_production.db
+config.bat
+node_modules
